@@ -1,0 +1,57 @@
+[
+  {
+    "_id": "1781620774044",
+    "name": "padmaja",
+    "email": "jdsfjjidhfjih@gmail.com",
+    "travelDate": "2026-12-10",
+    "travelers": "2",
+    "destinationId": 2,
+    "destinationName": "Swiss Alps Adventure",
+    "totalPrice": 5000,
+    "bookedAt": "2026-06-16T14:39:34.044Z"
+  },
+  {
+    "_id": "1781620936238",
+    "name": "padmaja",
+    "email": "jdsfjjidhfjih@gmail.com",
+    "travelDate": "2026-12-10",
+    "travelers": 1,
+    "destinationId": 2,
+    "destinationName": "Swiss Alps Adventure",
+    "totalPrice": 2500,
+    "bookedAt": "2026-06-16T14:42:16.238Z"
+  },
+  {
+    "_id": "1781668601017",
+    "name": "cinema picchodu",
+    "email": "greepsjohan@gmailcom",
+    "travelDate": "2026-06-30",
+    "travelers": 1,
+    "destinationId": 3,
+    "destinationName": "Tokyo City Tour",
+    "totalPrice": 1800,
+    "bookedAt": "2026-06-17T03:56:41.017Z"
+  },
+  {
+    "_id": "1781688022819",
+    "name": "cinema picchodu",
+    "email": "greepsjohan@gmailcom",
+    "travelDate": "2026-06-30",
+    "travelers": 1,
+    "destinationId": 3,
+    "destinationName": "Tokyo City Tour",
+    "totalPrice": 1800,
+    "bookedAt": "2026-06-17T09:20:22.820Z"
+  },
+  {
+    "_id": "1781799742800",
+    "name": "padmaja",
+    "email": "jdsfjjidhfjih@gmail.com",
+    "travelDate": "2026-12-10",
+    "travelers": 1,
+    "destinationId": 2,
+    "destinationName": "Swiss Alps Adventure",
+    "totalPrice": 2500,
+    "bookedAt": "2026-06-18T16:22:22.800Z"
+  }
+]
